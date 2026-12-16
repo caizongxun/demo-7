@@ -1,0 +1,80 @@
+/* AZURE PALMS — Soft Coastal Barefoot-Luxury Design Token System */
+:root {
+  /* Layer 1: Soft Calligraphic Serif + Breezy Rounded Humanist Sans (Distinct from demo06) */
+  --font-serif: 'Lora', 'Georgia', serif;
+  --font-sans: 'Plus Jakarta Sans', 'Nunito', system-ui, -apple-system, sans-serif;
+
+  --radius-arch: 150px 150px 28px 28px;
+  --radius-xl: 28px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-pill: 999px;
+
+  --ease-tide: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 220ms;
+  --dur-med: 460ms;
+  --dur-slow: 760ms;
+
+  --container: 1200px;
+}
+
+/* Theme 1: Lagoon (Default Airy Coastal Light — Shell Sand + Sea-Glass Teal) */
+:root,
+[data-theme="lagoon"] {
+  --bg: #f8f6f2;
+  --bg-soft: #eef2f1;
+  --surface: #ffffff;
+  --surface-tint: #f2f6f6;
+  --fg: #1d2c30;
+  --fg-muted: #56686d;
+  --fg-subtle: #829398;
+  --border: rgba(29, 44, 48, 0.09);
+  --border-strong: rgba(29, 44, 48, 0.17);
+  --accent: #24747e;
+  --accent-hover: #1b5d66;
+  --accent-soft: rgba(36, 116, 126, 0.10);
+  --accent-fg: #ffffff;
+  --veil-bg: #eef4f4;
+  --shadow-soft: 0 12px 34px rgba(24, 52, 58, 0.06);
+  --shadow-hover: 0 20px 46px rgba(24, 52, 58, 0.10);
+}
+
+/* Theme 2: Coral Dusk (Warm Sunlit Sand + Soft Terracotta Coral) */
+[data-theme="coral"] {
+  --bg: #f7f1ea;
+  --bg-soft: #efe5da;
+  --surface: #fffdf9;
+  --surface-tint: #f7ece3;
+  --fg: #2f2620;
+  --fg-muted: #6b5d53;
+  --fg-subtle: #968579;
+  --border: rgba(47, 38, 32, 0.09);
+  --border-strong: rgba(47, 38, 32, 0.18);
+  --accent: #b86449;
+  --accent-hover: #9c5038;
+  --accent-soft: rgba(184, 100, 73, 0.11);
+  --accent-fg: #fffdf9;
+  --veil-bg: #f2e6db;
+  --shadow-soft: 0 12px 34px rgba(56, 36, 24, 0.06);
+  --shadow-hover: 0 20px 46px rgba(56, 36, 24, 0.10);
+}
+
+/* Theme 3: Midnight Tide (Starlit Ocean Dark + Soft Seafoam) */
+[data-theme="midnight"] {
+  --bg: #121b20;
+  --bg-soft: #17232a;
+  --surface: #1c2a32;
+  --surface-tint: #22333d;
+  --fg: #eef3f4;
+  --fg-muted: #a8bcc2;
+  --fg-subtle: #789097;
+  --border: rgba(238, 243, 244, 0.10);
+  --border-strong: rgba(238, 243, 244, 0.20);
+  --accent: #7ebdb8;
+  --accent-hover: #96cfc9;
+  --accent-soft: rgba(126, 189, 184, 0.14);
+  --accent-fg: #121b20;
+  --veil-bg: #152128;
+  --shadow-soft: 0 14px 36px rgba(0, 0, 0, 0.30);
+  --shadow-hover: 0 22px 50px rgba(0, 0, 0, 0.44);
+}
